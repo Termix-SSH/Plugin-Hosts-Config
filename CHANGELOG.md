@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+### Fixed
+
+- Load the hosts file when TERMIX_HOSTS_CONFIG is set
+
 ## 1.2.0
 
 ### Changed
